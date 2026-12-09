@@ -11,4 +11,4 @@ Make sure [Node Version Manager](https://github.com/nvm-sh/nvm) is installed bef
 
 ## Deploy
 
-This project is configured for automatic deployments from the `master` branch using GitHub Actions.
+This project is configured for automatic deployments from the `main` branch using GitHub Actions.
